@@ -1,0 +1,6 @@
+@PrzykladoweKolokwium_HostAddress = http://localhost:5009
+
+GET {{PrzykladoweKolokwium_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
